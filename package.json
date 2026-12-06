@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@argos-ci/playwright": "^8.0.2",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "serve": "^14.2.8"
   }
 }
